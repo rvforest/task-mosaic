@@ -21,10 +21,6 @@ updates:
       # CommonJS. Revisit with an ESM migration.
       - dependency-name: string-argv
         versions: [">=0.4"]
-      # @vscode/test-electron 3 requires Node 22 or later, but CI runs the
-      # extension-host and Nox jobs on Node 20. Revisit when those move to 22.
-      - dependency-name: "@vscode/test-electron"
-        versions: [">=3"]
       # @types/vscode must not be newer than engines.vscode, or vsce refuses to
       # package the extension. Bump it together with engines.vscode.
       - dependency-name: "@types/vscode"
